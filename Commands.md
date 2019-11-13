@@ -6,6 +6,13 @@ The "say" command will make the computer anything you type after it.
 `Hello World!` _This is what you want to say_   
 Result:  
 `Hello World!`  
+## Special
+__________
+The "special" command will allow the computer to say words and variables.  
+`special`  
+`[number]` _This number means how many times your going to say something_.  
+`[Things to say]` _This'll be the stuff to say. If you're confused ('cause this really doesn't help), check out the examples page._
+**Remember**, you'll say something the number of times you've said number.
 ## Number
 _________
 The "number" command will create a variable that'll hold your number.  
