@@ -37,10 +37,9 @@ The "listen" command makes the computer listen for user input.
 `[id name]` _Put the id name here, make sure to use one that's **already** been made_.
 ## Wait
 _______
-This command doesn't work that much, so be careful when you use it.  
-`wait `  
-`[Number of secs]` _This really doesn't work._  
-It'll be great if _you'd_ like to help fix this command.  
+This command now fully works. But say 
+`wait ` _This goes after the thing you want to wait. Just read **Useful Info**._  
+`[Number of secs]`  
 ## Done
 _______
 The "done" command is what closes your program. All you got to do is say `done`, and the game will save your code. Then, all you got to do is run the program again, but don't select the run option. 
