@@ -1,9 +1,30 @@
 # Commands
 
 ## Say
-______
-The "say" command will make the computer anything you type after it.
-
-
-### Note
-#### This isn't done. We could use your help. Just edit this page to say all the commands and what they do.
+_______
+The "say" command will make the computer anything you type after it.  
+`say`  
+`Hello World!` _This is what you want to say_   
+Result:  
+`Hello World!`  
+## Number
+_________
+The "number" command will create a variable that'll hold your number.  
+`number`  
+`Name` _Here, you'll say the number name_  
+**Remember**, you'll want to say this at the start of your program.
+## Math
+_______
+The "math" command is your use for the number command. Here, you can do equations.  
+`math`  
+`Name` _This part is important. Here, you've got to say a name of a number that you've made earlier in the program._  
+`[Equation]` _Say your equation here, **No Spaces**. You can do stuff like `3+2` or `[number name]+[different number name]` or just a simple number, like `3`.  
+## Wait
+_______
+This command doesn't work that much, so be careful when you use it.  
+`wait `  
+`[Number of secs]` _This really doesn't work._  
+It'll be great if _you'd_ like to help fix this command.  
+## Done
+_______
+The "done" command is what closes your program. All you got to do is say `done`, and the game will save your code. Then, all you got to do is run the program again, but don't select the run option. 
