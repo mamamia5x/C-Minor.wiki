@@ -18,6 +18,17 @@ The "math" command is your use for the number command. Here, you can do equation
 `math`  
 `Name` _This part is important. Here, you've got to say a name of a number that you've made earlier in the program._  
 `[Equation]` _Say your equation here, **No Spaces**. You can do stuff like `3+2` or `[number name]+[different number name]` or just a simple number, like `3`.  
+## Id
+______
+The "id" command makes a variable that works for the _listen_ command.  
+`id`  
+`[id name]` _Give the id a name_.
+__
+## Listen
+_________
+The "listen" command makes the computer listen for user input.  
+`listen`  
+`[id name]` _Put the id name here, make sure to use one that's **already** been made_.
 ## Wait
 _______
 This command doesn't work that much, so be careful when you use it.  
