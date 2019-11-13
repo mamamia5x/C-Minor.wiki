@@ -35,9 +35,20 @@ _________
 The "listen" command makes the computer listen for user input.  
 `listen`  
 `[id name]` _Put the id name here, make sure to use one that's **already** been made_.
+## Ifequal
+______
+The "ifequal" command is a command that'll see if two things are equal.  
+`ifequal`  
+`[first item]` _This could either be a variable, some words or a number. To be a variable, just use the variable name. If you want it to match some words then say the words in quotes. If you want it to be a number (if one of the items is a number variable (not id), then just say the number. If it's a id, then say it in quotes._  
+`[second item]`  
+**Remember** anything after the ifequal command will happen if the ifequal statement is true. If you want to end this cycle, just say ifdone.
+## Ifdone
+_________
+The "ifdone" command is super simple. All it does is close up the ifequal statements.  
+`ifdone`
 ## Wait
 _______
-This command now fully works. But say 
+This command now fully works. But say  
 `wait ` _This goes after the thing you want to wait. Just read **Useful Info**._  
 `[Number of secs]`  
 ## Done
