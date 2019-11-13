@@ -23,7 +23,6 @@ ______
 The "id" command makes a variable that works for the _listen_ command.  
 `id`  
 `[id name]` _Give the id a name_.
-__
 ## Listen
 _________
 The "listen" command makes the computer listen for user input.  
