@@ -48,7 +48,7 @@ The "ifdone" command is super simple. All it does is close up the ifequal statem
 `ifdone`
 ## Wait
 _______
-This command now fully works. But say  
+This command is better working now, but still can be fixed.
 `wait ` _This goes after the thing you want to wait. Just read **Useful Info**._  
 `[Number of secs]`  
 ## Done
