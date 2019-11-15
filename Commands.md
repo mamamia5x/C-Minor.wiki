@@ -15,7 +15,7 @@ The "special" command will allow the computer to say words and variables.
 **Remember**, you'll say something the number of times you've said number.
 ## Clear
 _________
-The "clear" command is super simple, all it does is clear the screen for the program you are making.
+The "clear" command is super simple, all it does is clear the screen for the program you are making.  
 `clear`
 ## Number
 _________
