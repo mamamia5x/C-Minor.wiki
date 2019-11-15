@@ -13,6 +13,10 @@ The "special" command will allow the computer to say words and variables.
 `[number]` _This number means how many times your going to say something_.  
 `[Things to say]` _This'll be the stuff to say. If you're confused ('cause this really doesn't help), check out the examples page._
 **Remember**, you'll say something the number of times you've said number.
+## Clear
+_________
+The "clear" command is super simple, all it does is clear the screen for the program you are making.
+`clear`
 ## Number
 _________
 The "number" command will create a variable that'll hold your number.  
